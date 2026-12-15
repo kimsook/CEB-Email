@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+*.spec
+*.sqlite*
+.local-data/
+*.log
+
+# Local customer lists, invoices and exports (fictional examples stay in examples/).
+/*.xlsx
+/*.xls
+/*.csv
+/*.pdf
+
+# Local mail data, backups, extracted previews and credentials.
+*.db
+*.db-*
+*.sqlite*-*
+backups/
+account-backups/
+preview/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+secrets.json

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ceb-emailer"
+version = "1.0.0"
+description = "Reviewed customer communications for Central Entertainment Bureau"
+requires-python = ">=3.11"
+dependencies = ["PySide6-Essentials>=6.8,<7", "openpyxl>=3.1,<4", "pypdf>=5,<7", "keyring>=25,<26", "tzdata>=2025.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pyinstaller>=6,<7"]
+
+[project.scripts]
+ceb-emailer = "ceb_emailer.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["ceb_emailer*"]
+
+[tool.setuptools.package-data]
+ceb_emailer = ["assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

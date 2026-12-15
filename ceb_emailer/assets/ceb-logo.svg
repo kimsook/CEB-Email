@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="100" viewBox="0 0 330 100" role="img" aria-labelledby="title desc">
+  <title id="title">Central Entertainment Bureau</title>
+  <desc id="desc">CEB’s interlocking purple, gold and red circular emblem with a three-line ivory wordmark.</desc>
+  <defs>
+    <linearGradient id="purple" x1="13" y1="10" x2="50" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9637ad"/>
+      <stop offset="1" stop-color="#602178"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="25" y1="20" x2="54" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e6c55b"/>
+      <stop offset="1" stop-color="#bb8e25"/>
+    </linearGradient>
+    <linearGradient id="red" x1="52" y1="18" x2="81" y2="82" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c3425e"/>
+      <stop offset="1" stop-color="#962c45"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="butt">
+    <path d="M52 7a43 43 0 0 0 0 86" stroke="url(#purple)" stroke-width="12"/>
+    <path d="M52 21a29 29 0 0 0 0 58" stroke="url(#gold)" stroke-width="12"/>
+    <path d="M52 21a29 29 0 0 1 0 58" stroke="url(#red)" stroke-width="12"/>
+    <path d="M31 50h21" stroke="url(#gold)" stroke-width="12"/>
+    <path d="M52 50h29" stroke="url(#red)" stroke-width="12"/>
+    <path d="M51 2a48 48 0 0 0-44 31" stroke="#d391df" stroke-opacity=".2" stroke-width="1"/>
+    <path d="M51 16a34 34 0 0 0-30 18" stroke="#fff1b7" stroke-opacity=".3" stroke-width="1"/>
+    <path d="M53 16a34 34 0 0 1 27 16" stroke="#f2a8b6" stroke-opacity=".25" stroke-width="1"/>
+  </g>
+  <g fill="#f5f2e9" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="600" letter-spacing="-.85">
+    <text x="104" y="31">Central</text>
+    <text x="104" y="59">Entertainment</text>
+    <text x="104" y="87">Bureau</text>
+  </g>
+</svg>

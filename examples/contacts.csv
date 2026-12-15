@@ -1,0 +1,4 @@
+﻿A/C,Name,Address1,Address2,Address3,Contact,Email,Second Email,Cc,Bcc,Group,Active
+DEMO-001,Harbour Arts (fictional),1 Fictional Quay,Sample Harbour,Demo County,Alex Sample,harbour@example.com,harbour-office@example.com,books@example.com;accounts@example.com,,Demo,true
+DEMO-002,Orchard Theatre (fictional),2 Example Lane,Sample Village,Demo County,Sam Example,orchard@example.com,orchard-office@example.com,books@example.com,,Demo,true
+DEMO-003,Lighthouse Events (fictional),3 Sample Road,Example Town,Demo County,Jamie Demo,events@example.com,,,,Demo,true

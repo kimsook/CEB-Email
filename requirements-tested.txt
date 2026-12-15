@@ -1,0 +1,8 @@
+# Tested top-level versions; transitive dependencies resolve for the target OS.
+PySide6-Essentials==6.12.1
+openpyxl==3.1.5
+pypdf==6.21.4
+keyring==25.7.0
+tzdata==2026.6
+pytest==9.2.0
+pyinstaller==6.22.3
